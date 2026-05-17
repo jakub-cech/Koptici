@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontakt – telefony, e-mail a kontaktní formulář.">
+    <title>Kontakt :: Psychoterapie Koptovi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-mark">PK</span>
+                <span class="logo-text">Psychoterapie<br><em>Koptovi</em></span>
+            </a>
+            <button class="nav-toggle" aria-label="Otevřít menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="main-nav">
+                <a href="index.html">Úvodní stránka</a>
+                <a href="spod.html">SPOD</a>
+                <a href="publikace.html">Publikace a literatura</a>
+                <a href="kurzy.html">Kurzy</a>
+                <a href="odkazy.html">Odkazy</a>
+                <a href="kontakt.html" class="nav-cta active">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow">Krize je příležitost ke změně — změna je příležitost k novému startu</span>
+                <h1>Kontakt</h1>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <h2>Psychoterapie — Koptovi</h2>
+
+                    <div class="contact-block">
+                        <h3>Telefon</h3>
+                        <a href="tel:+420736534308" class="contact-link big">736 534 308</a>
+                        <a href="tel:+420733745852" class="contact-link big">733 745 852</a>
+                    </div>
+
+                    <div class="contact-block">
+                        <h3>E-mail</h3>
+                        <a href="mailto:pkopta@seznam.cz" class="contact-link big">pkopta@seznam.cz</a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <h2>Napište nám</h2>
+
+                        <div class="form-row">
+                            <label for="name">Jméno *</label>
+                            <input type="text" id="name" name="name" required placeholder="Vaše jméno">
+                            <span class="form-error" data-for="name"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required placeholder="vas@email.cz">
+                            <span class="form-error" data-for="email"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <label for="phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone" placeholder="(nepovinné)">
+                        </div>
+
+                        <div class="form-row">
+                            <label for="message">Zpráva *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Vaše zpráva"></textarea>
+                            <span class="form-error" data-for="message"></span>
+                        </div>
+
+                        <div class="form-row checkbox-row">
+                            <input type="checkbox" id="gdpr" name="gdpr" required>
+                            <label for="gdpr">Souhlasím se zpracováním osobních údajů pro účely odpovědi na zprávu. *</label>
+                            <span class="form-error" data-for="gdpr"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Odeslat zprávu</button>
+
+                        <div class="form-success" id="formSuccess" hidden>
+                            <strong>Děkujeme!</strong> Vaše zpráva byla odeslána.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <span class="logo">
+                    <span class="logo-mark">PK</span>
+                    <span class="logo-text">Psychoterapie<br><em>Koptovi</em></span>
+                </span>
+                <p>Krize je příležitost ke změně — změna je příležitost k novému startu.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigace</h4>
+                <a href="spod.html">SPOD – doprovázení náhradních rodin</a>
+                <a href="publikace.html">Publikace a literatura</a>
+                <a href="kurzy.html">Kurzy</a>
+                <a href="odkazy.html">Odkazy</a>
+            </div>
+            <div class="footer-col">
+                <h4>Kontakt</h4>
+                <a href="tel:+420736534308">736 534 308</a>
+                <a href="tel:+420733745852">733 745 852</a>
+                <a href="mailto:pkopta@seznam.cz">pkopta@seznam.cz</a>
+                <a href="kontakt.html">Kontaktní formulář</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>Pavel Kopta © 2012 Všechna práva vyhrazena.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

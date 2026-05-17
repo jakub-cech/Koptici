@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A8C8E8"/>
+      <stop offset="60%" stop-color="#D4E4F0"/>
+      <stop offset="100%" stop-color="#B5C99A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <path d="M0 380 Q 200 340 400 360 T 800 370 L 800 500 L 0 500 Z" fill="#7A8466" opacity="0.7"/>
+  <path d="M0 420 Q 300 400 500 410 T 800 405 L 800 500 L 0 500 Z" fill="#5C6B4E"/>
+  <text x="400" y="240" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#3D2E1F" font-style="italic">Místo pro společnou fotku</text>
+  <text x="400" y="280" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#5C4A38">Pavel a Naděžda Koptovi</text>
+</svg>

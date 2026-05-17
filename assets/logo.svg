@@ -1,0 +1,63 @@
+<svg viewBox="0 0 240 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Psychoterapie Koptovi – logo">
+  <defs>
+    <!-- Drsná akvarelová textura -->
+    <filter id="watercolor" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="7"/>
+      <feDisplacementMap in="SourceGraphic" scale="6"/>
+    </filter>
+    <filter id="watercolor-soft" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="11"/>
+      <feDisplacementMap in="SourceGraphic" scale="3"/>
+    </filter>
+
+    <!-- Přechody, které dodávají skvrnám hloubku -->
+    <radialGradient id="terraGrad" cx="40%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#D17050"/>
+      <stop offset="60%" stop-color="#B5563A"/>
+      <stop offset="100%" stop-color="#8E3F28"/>
+    </radialGradient>
+    <radialGradient id="oliveGrad" cx="60%" cy="60%" r="65%">
+      <stop offset="0%" stop-color="#A4AC8E"/>
+      <stop offset="55%" stop-color="#7A8466"/>
+      <stop offset="100%" stop-color="#566049"/>
+    </radialGradient>
+    <radialGradient id="sandGrad" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#E5BF8F"/>
+      <stop offset="100%" stop-color="#C4925A"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Spodní vrstva: jemný krémový "papír" — nepravidelná elipsa -->
+  <ellipse cx="120" cy="125" rx="110" ry="100" fill="#F2EADD" opacity="0.55" filter="url(#watercolor-soft)"/>
+
+  <!-- Olivová skvrna -->
+  <ellipse cx="98" cy="135" rx="62" ry="58" fill="url(#oliveGrad)" opacity="0.82" filter="url(#watercolor)"/>
+
+  <!-- Terakotová skvrna (překrývá olivovou) — vzájemné prolnutí dvou barev -->
+  <ellipse cx="148" cy="105" rx="64" ry="58" fill="url(#terraGrad)" opacity="0.88" filter="url(#watercolor)"/>
+
+  <!-- Pískové akcenty: kapky/cákance -->
+  <circle cx="200" cy="58" r="9" fill="url(#sandGrad)" opacity="0.95"/>
+  <circle cx="42" cy="62" r="5" fill="#D4A574" opacity="0.75"/>
+  <circle cx="215" cy="165" r="4" fill="#B5563A" opacity="0.6"/>
+  <circle cx="32" cy="180" r="3.5" fill="#7A8466" opacity="0.7"/>
+
+  <!-- Štětcový oblouk pod skvrnami — uzemní logo -->
+  <path d="M 30 205 Q 120 192 210 208"
+        stroke="#3D2E1F" stroke-width="3.5" stroke-linecap="round" fill="none" opacity="0.8"/>
+
+  <!-- Druhý jemnější tah pro hloubku -->
+  <path d="M 50 215 Q 130 207 195 218"
+        stroke="#3D2E1F" stroke-width="1.4" stroke-linecap="round" fill="none" opacity="0.45"/>
+
+  <!-- Monogram "PK" ručně tažený — propojuje obě skvrny -->
+  <g stroke="#FAF6F0" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.95">
+    <!-- P -->
+    <path d="M 86 78 L 86 148"/>
+    <path d="M 86 78 Q 116 78 116 100 Q 116 122 86 122"/>
+    <!-- K -->
+    <path d="M 138 78 L 138 148"/>
+    <path d="M 138 113 L 168 85"/>
+    <path d="M 138 113 L 170 148"/>
+  </g>
+</svg>
