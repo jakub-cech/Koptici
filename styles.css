@@ -770,7 +770,9 @@ p { margin: 0 0 1em; color: var(--ink-soft); }
     font-size: 1.5rem;
     color: var(--terracotta);
     font-weight: 500;
-    display: inline-block;
+    display: block;
+    width: max-content;
+    max-width: 100%;
     margin-top: 0.3em;
 }
 
